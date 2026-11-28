@@ -1,4 +1,5 @@
 # B3. Agent
+- [2026/11] **[Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)](https://arxiv.org/abs/2611.26553)** [<img src="https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/brands/github.svg" alt="Code" width="15" height="15">](https://github.com/jackson-cmd/rogue-ai-bench) ![LLM](https://img.shields.io/badge/LLM-589cf4) ![Benchmark](https://img.shields.io/badge/Benchmark-87b800)
 - [2026/08] **[Can escalation channels redirect reward hacking toward defect disclosure?](https://arxiv.org/abs/2608.29460)** ![LLM](https://img.shields.io/badge/LLM-589cf4)
 - [2026/08] **[Safe to Resume? Breaking Execution Continuity of Agent Execution via Rollback](https://arxiv.org/abs/2608.29381)** ![LLM](https://img.shields.io/badge/LLM-589cf4)
 - [2026/08] **[Influence Is Not Authority: When Causal Guardrail Signals Make Legitimate Tool Use Look Like an Attack in Tool-Using LLM Agents](https://arxiv.org/abs/2608.29942)** ![LLM](https://img.shields.io/badge/LLM-589cf4) ![Toolcall](https://img.shields.io/badge/Toolcall-87b800)
