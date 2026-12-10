@@ -12,6 +12,7 @@
 - [2025/10] **[Refusal Falls off a Cliff: How Safety Alignment Fails in Reasoning?](https://arxiv.org/abs/2510.06036)** ![LLM](https://img.shields.io/badge/LLM-589cf4)
 - [2025/10] **[Fewer Weights, More Problems: A Practical Attack on LLM Pruning](https://arxiv.org/abs/2510.07985)** ![LLM](https://img.shields.io/badge/LLM-589cf4)
 - [2025/10] **[LLMs Learn to Deceive Unintentionally: Emergent Misalignment in Dishonesty from Misaligned Samples to Biased Human-AI Interactions](https://arxiv.org/abs/2510.08211)** ![LLM](https://img.shields.io/badge/LLM-589cf4)
+- [2025/09] **[Reasoned Safety Alignment: Ensuring Jailbreak Defense via Answer-Then-Check](https://arxiv.org/abs/2509.11629)** ![LLM](https://img.shields.io/badge/LLM-589cf4)
 - [2025/09] **[OrthAlign: Orthogonal Subspace Decomposition for Non-Interfering Multi-Objective Alignment](https://arxiv.org/abs/2509.24610)** ![LLM](https://img.shields.io/badge/LLM-589cf4)
 - [2025/09] **[Defending MoE LLMs against Harmful Fine-Tuning via Safety Routing Alignment](https://arxiv.org/abs/2509.22745)** ![LLM](https://img.shields.io/badge/LLM-589cf4) ![MoE](https://img.shields.io/badge/MoE-87b800)
 - [2025/09] **[GSPR: Aligning LLM Safeguards as Generalizable Safety Policy Reasoners](https://arxiv.org/abs/2509.24418)** ![LLM](https://img.shields.io/badge/LLM-589cf4)
